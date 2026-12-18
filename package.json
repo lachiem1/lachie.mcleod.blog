@@ -2,6 +2,9 @@
   "name": "lachie.mcleod.blog",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "^24.0.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -9,5 +12,8 @@
   },
   "dependencies": {
     "astro": "^7.5.2"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
