@@ -14,7 +14,7 @@ const base = rawBase.endsWith("/") ? rawBase : `${rawBase}/`;
   <ul class="post-list">
     {posts.map((post) => (
       <li>
-        <a href={`${base}posts/${post.slug}/`}><strong>{post.data.title}</strong></a>
+        <a href={`${base}posts/${post.id}/`}><strong>{post.data.title}</strong></a>
         <div class="post-meta">
           <time datetime={post.data.pubDate.toISOString()}>
             {post.data.pubDate.toLocaleDateString("en-AU", {
